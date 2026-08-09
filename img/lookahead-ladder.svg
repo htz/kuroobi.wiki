@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="780" height="226" viewBox="0 0 780 226" font-family="-apple-system, BlinkMacSystemFont, 'Hiragino Sans', sans-serif">
+<rect width="780" height="226" fill="#ffffff"/>
+<text x="20" y="26" font-size="14" font-weight="700" fill="#1f2328">並べ替え用の先読みは 1 手ずつ深くする</text>
+<text x="20" y="45" font-size="11" fill="#59636e">枝刈り付きの探索は 1 手深くするたびに数倍になるので、倍々に飛ばすと払いすぎる</text>
+<text x="60" y="84" font-size="10" fill="#59636e" text-anchor="start" font-weight="400" font-family="-apple-system, BlinkMacSystemFont, 'Hiragino Sans', sans-serif">空きマス</text>
+<text x="150" y="84" font-size="11" fill="#1f2328" text-anchor="middle" font-weight="400" font-family="ui-monospace, SFMono-Regular, Menlo, monospace">18</text>
+<text x="218" y="84" font-size="11" fill="#1f2328" text-anchor="middle" font-weight="400" font-family="ui-monospace, SFMono-Regular, Menlo, monospace">19</text>
+<text x="286" y="84" font-size="11" fill="#1f2328" text-anchor="middle" font-weight="400" font-family="ui-monospace, SFMono-Regular, Menlo, monospace">20</text>
+<text x="354" y="84" font-size="11" fill="#1f2328" text-anchor="middle" font-weight="400" font-family="ui-monospace, SFMono-Regular, Menlo, monospace">21</text>
+<text x="422" y="84" font-size="11" fill="#1f2328" text-anchor="middle" font-weight="400" font-family="ui-monospace, SFMono-Regular, Menlo, monospace">22</text>
+<text x="490" y="84" font-size="11" fill="#1f2328" text-anchor="middle" font-weight="400" font-family="ui-monospace, SFMono-Regular, Menlo, monospace">23</text>
+<text x="558" y="84" font-size="11" fill="#1f2328" text-anchor="middle" font-weight="400" font-family="ui-monospace, SFMono-Regular, Menlo, monospace">24</text>
+<text x="626" y="84" font-size="11" fill="#1f2328" text-anchor="middle" font-weight="400" font-family="ui-monospace, SFMono-Regular, Menlo, monospace">25</text>
+<text x="132" y="116" font-size="10" fill="#1f2328" text-anchor="end" font-weight="600" font-family="-apple-system, BlinkMacSystemFont, 'Hiragino Sans', sans-serif">倍々に飛ぶ</text>
+<rect x="133" y="104" width="34" height="6" rx="3" fill="#b06a5c" stroke="none" stroke-width="1"/>
+<text x="150" y="123" font-size="10" fill="#b06a5c" text-anchor="middle" font-weight="600" font-family="-apple-system, BlinkMacSystemFont, 'Hiragino Sans', sans-serif">0 手</text>
+<rect x="201" y="104" width="34" height="6" rx="3" fill="#b06a5c" stroke="none" stroke-width="1"/>
+<text x="218" y="123" font-size="10" fill="#b06a5c" text-anchor="middle" font-weight="600" font-family="-apple-system, BlinkMacSystemFont, 'Hiragino Sans', sans-serif">0 手</text>
+<rect x="269" y="104" width="34" height="6" rx="3" fill="#b06a5c" stroke="none" stroke-width="1"/>
+<text x="286" y="123" font-size="10" fill="#b06a5c" text-anchor="middle" font-weight="600" font-family="-apple-system, BlinkMacSystemFont, 'Hiragino Sans', sans-serif">0 手</text>
+<rect x="337" y="104" width="34" height="24" rx="3" fill="#b06a5c" stroke="none" stroke-width="1"/>
+<text x="354" y="141" font-size="10" fill="#b06a5c" text-anchor="middle" font-weight="600" font-family="-apple-system, BlinkMacSystemFont, 'Hiragino Sans', sans-serif">2 手</text>
+<rect x="405" y="104" width="34" height="24" rx="3" fill="#b06a5c" stroke="none" stroke-width="1"/>
+<text x="422" y="141" font-size="10" fill="#b06a5c" text-anchor="middle" font-weight="600" font-family="-apple-system, BlinkMacSystemFont, 'Hiragino Sans', sans-serif">2 手</text>
+<rect x="473" y="104" width="34" height="24" rx="3" fill="#b06a5c" stroke="none" stroke-width="1"/>
+<text x="490" y="141" font-size="10" fill="#b06a5c" text-anchor="middle" font-weight="600" font-family="-apple-system, BlinkMacSystemFont, 'Hiragino Sans', sans-serif">2 手</text>
+<rect x="541" y="104" width="34" height="42" rx="3" fill="#b06a5c" stroke="none" stroke-width="1"/>
+<text x="558" y="159" font-size="10" fill="#b06a5c" text-anchor="middle" font-weight="600" font-family="-apple-system, BlinkMacSystemFont, 'Hiragino Sans', sans-serif">4 手</text>
+<rect x="609" y="104" width="34" height="42" rx="3" fill="#b06a5c" stroke="none" stroke-width="1"/>
+<text x="626" y="159" font-size="10" fill="#b06a5c" text-anchor="middle" font-weight="600" font-family="-apple-system, BlinkMacSystemFont, 'Hiragino Sans', sans-serif">4 手</text>
+<text x="132" y="174" font-size="10" fill="#1f2328" text-anchor="end" font-weight="600" font-family="-apple-system, BlinkMacSystemFont, 'Hiragino Sans', sans-serif">1 手ずつ</text>
+<rect x="133" y="162" width="34" height="15" rx="3" fill="#4a7fb5" stroke="none" stroke-width="1"/>
+<text x="150" y="190" font-size="10" fill="#4a7fb5" text-anchor="middle" font-weight="600" font-family="-apple-system, BlinkMacSystemFont, 'Hiragino Sans', sans-serif">1 手</text>
+<rect x="201" y="162" width="34" height="15" rx="3" fill="#4a7fb5" stroke="none" stroke-width="1"/>
+<text x="218" y="190" font-size="10" fill="#4a7fb5" text-anchor="middle" font-weight="600" font-family="-apple-system, BlinkMacSystemFont, 'Hiragino Sans', sans-serif">1 手</text>
+<rect x="269" y="162" width="34" height="15" rx="3" fill="#4a7fb5" stroke="none" stroke-width="1"/>
+<text x="286" y="190" font-size="10" fill="#4a7fb5" text-anchor="middle" font-weight="600" font-family="-apple-system, BlinkMacSystemFont, 'Hiragino Sans', sans-serif">1 手</text>
+<rect x="337" y="162" width="34" height="24" rx="3" fill="#4a7fb5" stroke="none" stroke-width="1"/>
+<text x="354" y="199" font-size="10" fill="#4a7fb5" text-anchor="middle" font-weight="600" font-family="-apple-system, BlinkMacSystemFont, 'Hiragino Sans', sans-serif">2 手</text>
+<rect x="405" y="162" width="34" height="24" rx="3" fill="#4a7fb5" stroke="none" stroke-width="1"/>
+<text x="422" y="199" font-size="10" fill="#4a7fb5" text-anchor="middle" font-weight="600" font-family="-apple-system, BlinkMacSystemFont, 'Hiragino Sans', sans-serif">2 手</text>
+<rect x="473" y="162" width="34" height="24" rx="3" fill="#4a7fb5" stroke="none" stroke-width="1"/>
+<text x="490" y="199" font-size="10" fill="#4a7fb5" text-anchor="middle" font-weight="600" font-family="-apple-system, BlinkMacSystemFont, 'Hiragino Sans', sans-serif">2 手</text>
+<rect x="541" y="162" width="34" height="33" rx="3" fill="#4a7fb5" stroke="none" stroke-width="1"/>
+<text x="558" y="208" font-size="10" fill="#4a7fb5" text-anchor="middle" font-weight="600" font-family="-apple-system, BlinkMacSystemFont, 'Hiragino Sans', sans-serif">3 手</text>
+<rect x="609" y="162" width="34" height="33" rx="3" fill="#4a7fb5" stroke="none" stroke-width="1"/>
+<text x="626" y="208" font-size="10" fill="#4a7fb5" text-anchor="middle" font-weight="600" font-family="-apple-system, BlinkMacSystemFont, 'Hiragino Sans', sans-serif">3 手</text>
+<text x="60" y="214" font-size="10" fill="#59636e" text-anchor="start" font-weight="400" font-family="-apple-system, BlinkMacSystemFont, 'Hiragino Sans', sans-serif">深い問題で −25%。並べ替えの機構は深い局面で全体の 43.8% を占める (浅い局面では 21%)</text>
+</svg>

@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="820" height="250" viewBox="0 0 820 250" font-family="-apple-system, BlinkMacSystemFont, 'Hiragino Sans', sans-serif">
+<rect width="820" height="250" fill="#ffffff"/>
+<text x="20" y="26" font-size="14" font-weight="700" fill="#1f2328">終盤は空きマス数で経路を分ける</text>
+<text x="20" y="45" font-size="11" fill="#59636e">残りが少ないほど専用の軽い経路へ。ノードの大半は浅い側に集まる</text>
+<rect x="40" y="96" width="54" height="58" rx="5" fill="#e6efe0" stroke="#d0d7de" stroke-width="1"/>
+<text x="67.0" y="88" font-size="10" fill="#59636e" text-anchor="middle" font-weight="400" font-family="-apple-system, BlinkMacSystemFont, 'Hiragino Sans', sans-serif">空き 1</text>
+<text x="67.0" y="122" font-size="10.5" fill="#1f2328" text-anchor="middle" font-weight="600" font-family="-apple-system, BlinkMacSystemFont, 'Hiragino Sans', sans-serif">last1</text>
+<rect x="100" y="96" width="54" height="58" rx="5" fill="#e6efe0" stroke="#d0d7de" stroke-width="1"/>
+<text x="127.0" y="88" font-size="10" fill="#59636e" text-anchor="middle" font-weight="400" font-family="-apple-system, BlinkMacSystemFont, 'Hiragino Sans', sans-serif">空き 2</text>
+<text x="127.0" y="122" font-size="10.5" fill="#1f2328" text-anchor="middle" font-weight="600" font-family="-apple-system, BlinkMacSystemFont, 'Hiragino Sans', sans-serif">last2</text>
+<rect x="160" y="96" width="54" height="58" rx="5" fill="#e6efe0" stroke="#d0d7de" stroke-width="1"/>
+<text x="187.0" y="88" font-size="10" fill="#59636e" text-anchor="middle" font-weight="400" font-family="-apple-system, BlinkMacSystemFont, 'Hiragino Sans', sans-serif">空き 3</text>
+<text x="187.0" y="122" font-size="10.5" fill="#1f2328" text-anchor="middle" font-weight="600" font-family="-apple-system, BlinkMacSystemFont, 'Hiragino Sans', sans-serif">last3</text>
+<rect x="220" y="96" width="54" height="58" rx="5" fill="#e6efe0" stroke="#d0d7de" stroke-width="1"/>
+<text x="247.0" y="88" font-size="10" fill="#59636e" text-anchor="middle" font-weight="400" font-family="-apple-system, BlinkMacSystemFont, 'Hiragino Sans', sans-serif">空き 4</text>
+<text x="247.0" y="122" font-size="10.5" fill="#1f2328" text-anchor="middle" font-weight="600" font-family="-apple-system, BlinkMacSystemFont, 'Hiragino Sans', sans-serif">last4</text>
+<rect x="280" y="96" width="104" height="58" rx="5" fill="#e6efe0" stroke="#d0d7de" stroke-width="1"/>
+<text x="332.0" y="88" font-size="10" fill="#59636e" text-anchor="middle" font-weight="400" font-family="-apple-system, BlinkMacSystemFont, 'Hiragino Sans', sans-serif">空き 5〜6</text>
+<text x="332.0" y="122" font-size="10.5" fill="#1f2328" text-anchor="middle" font-weight="600" font-family="-apple-system, BlinkMacSystemFont, 'Hiragino Sans', sans-serif">素朴 αβ</text>
+<text x="332.0" y="140" font-size="9.5" fill="#59636e" text-anchor="middle" font-weight="400" font-family="-apple-system, BlinkMacSystemFont, 'Hiragino Sans', sans-serif">+ パリティ</text>
+<rect x="390" y="96" width="144" height="58" rx="5" fill="#dbe6f0" stroke="#d0d7de" stroke-width="1"/>
+<text x="462.0" y="88" font-size="10" fill="#59636e" text-anchor="middle" font-weight="400" font-family="-apple-system, BlinkMacSystemFont, 'Hiragino Sans', sans-serif">空き 7〜11</text>
+<text x="462.0" y="122" font-size="10.5" fill="#1f2328" text-anchor="middle" font-weight="600" font-family="-apple-system, BlinkMacSystemFont, 'Hiragino Sans', sans-serif">着手リスト</text>
+<text x="462.0" y="140" font-size="9.5" fill="#59636e" text-anchor="middle" font-weight="400" font-family="-apple-system, BlinkMacSystemFont, 'Hiragino Sans', sans-serif">+ 静的順序</text>
+<rect x="540" y="96" width="164" height="58" rx="5" fill="#dbe6f0" stroke="#d0d7de" stroke-width="1"/>
+<text x="622.0" y="88" font-size="10" fill="#59636e" text-anchor="middle" font-weight="400" font-family="-apple-system, BlinkMacSystemFont, 'Hiragino Sans', sans-serif">空き 12 以上</text>
+<text x="622.0" y="122" font-size="10.5" fill="#1f2328" text-anchor="middle" font-weight="600" font-family="-apple-system, BlinkMacSystemFont, 'Hiragino Sans', sans-serif">PVS</text>
+<text x="622.0" y="140" font-size="9.5" fill="#59636e" text-anchor="middle" font-weight="400" font-family="-apple-system, BlinkMacSystemFont, 'Hiragino Sans', sans-serif">+ 置換表 + ETC</text>
+<line x1="40" y1="168" x2="274" y2="168" stroke="#2f6f3e" stroke-width="2"/>
+<text x="157.0" y="186" font-size="10" fill="#2f6f3e" text-anchor="middle" font-weight="600" font-family="-apple-system, BlinkMacSystemFont, 'Hiragino Sans', sans-serif">生ビットボード (手番を引数順で表す)</text>
+<text x="157.0" y="202" font-size="10" fill="#59636e" text-anchor="middle" font-weight="400" font-family="-apple-system, BlinkMacSystemFont, 'Hiragino Sans', sans-serif">ノードの大半がここ</text>
+<text x="40" y="232" font-size="10" fill="#59636e" text-anchor="start" font-weight="400" font-family="-apple-system, BlinkMacSystemFont, 'Hiragino Sans', sans-serif">厳密な値が出るので、変更のたびにノード数を対照にできる — 実装の改善と探索の改善を切り分けられる</text>
+</svg>

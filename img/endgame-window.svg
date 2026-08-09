@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="780" height="296" viewBox="0 0 780 296" font-family="-apple-system, BlinkMacSystemFont, 'Hiragino Sans', sans-serif">
+<rect width="780" height="296" fill="#ffffff"/>
+<text x="20" y="26" font-size="14" font-weight="700" fill="#1f2328">厳密探索の窓は推定を中心に置く</text>
+<text x="20" y="45" font-size="11" fill="#59636e">固定の帯だと、真の値が帯の外にある局面が全幅に落ちて高くつく</text>
+<defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0 0 L10 5 L0 10 z" fill="#59636e"/></marker></defs>
+<text x="20" y="86" font-size="12" fill="#1f2328" text-anchor="start" font-weight="700" font-family="-apple-system, BlinkMacSystemFont, 'Hiragino Sans', sans-serif">固定の帯</text>
+<text x="36" y="110" font-size="10" fill="#59636e" text-anchor="start" font-weight="400" font-family="-apple-system, BlinkMacSystemFont, 'Hiragino Sans', sans-serif">勝敗判定</text>
+<text x="36" y="134" font-size="10" fill="#59636e" text-anchor="start" font-weight="400" font-family="-apple-system, BlinkMacSystemFont, 'Hiragino Sans', sans-serif">±8 の帯</text>
+<rect x="364.4" y="123" width="131.20000000000005" height="15" rx="3" fill="#b06a5c" stroke="none" stroke-width="1"/>
+<text x="36" y="158" font-size="10" fill="#59636e" text-anchor="start" font-weight="400" font-family="-apple-system, BlinkMacSystemFont, 'Hiragino Sans', sans-serif">外れたら全幅 (−32〜+32)</text>
+<rect x="184.00000000000003" y="147" width="492.0" height="15" rx="3" fill="#b06a5c" stroke="none" stroke-width="1"/>
+<text x="20" y="182" font-size="12" fill="#1f2328" text-anchor="start" font-weight="700" font-family="-apple-system, BlinkMacSystemFont, 'Hiragino Sans', sans-serif">推定を中心に</text>
+<text x="36" y="206" font-size="10" fill="#59636e" text-anchor="start" font-weight="400" font-family="-apple-system, BlinkMacSystemFont, 'Hiragino Sans', sans-serif">推定 e を得る</text>
+<text x="36" y="230" font-size="10" fill="#59636e" text-anchor="start" font-weight="400" font-family="-apple-system, BlinkMacSystemFont, 'Hiragino Sans', sans-serif">[e−2, e+2]</text>
+<rect x="413.6" y="219" width="32.799999999999955" height="15" rx="3" fill="#4a7fb5" stroke="none" stroke-width="1"/>
+<text x="36" y="254" font-size="10" fill="#59636e" text-anchor="start" font-weight="400" font-family="-apple-system, BlinkMacSystemFont, 'Hiragino Sans', sans-serif">外れた側だけ 2 倍</text>
+<rect x="364.4" y="243" width="82.0" height="15" rx="3" fill="#4a7fb5" stroke="none" stroke-width="1"/>
+<line x1="430.0" y1="70" x2="430.0" y2="270" stroke="#876819" stroke-width="1.2" stroke-dasharray="3 3"/>
+<text x="430.0" y="64" font-size="9" fill="#876819" text-anchor="middle" font-weight="600" font-family="-apple-system, BlinkMacSystemFont, 'Hiragino Sans', sans-serif">真の値</text>
+<text x="20" y="282" font-size="10" fill="#59636e" text-anchor="start" font-weight="400" font-family="-apple-system, BlinkMacSystemFont, 'Hiragino Sans', sans-serif">深い 3 問で −38〜62%。厳密解が出る領域だからこそ、推定を窓の中心として持ち回れる</text>
+</svg>

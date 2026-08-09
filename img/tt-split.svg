@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="260" viewBox="0 0 760 260" font-family="-apple-system, BlinkMacSystemFont, 'Hiragino Sans', sans-serif">
+<rect width="760" height="260" fill="#ffffff"/>
+<text x="20" y="26" font-size="14" font-weight="700" fill="#1f2328">置換表を空きマス数で分ける</text>
+<text x="20" y="45" font-size="11" fill="#59636e">大きい表は引くたびに DRAM を往復する。浅い領域だけキャッシュに載る表へ回す</text>
+<text x="140" y="72" font-size="11" fill="#1f2328" text-anchor="middle" font-weight="600" font-family="-apple-system, BlinkMacSystemFont, 'Hiragino Sans', sans-serif">空き 10 以上</text>
+<rect x="40" y="84" width="200" height="120" rx="6" fill="#ffffff" stroke="#2d5f99" stroke-width="1.6"/>
+<text x="140" y="112" font-size="13" fill="#2d5f99" text-anchor="middle" font-weight="700" font-family="-apple-system, BlinkMacSystemFont, 'Hiragino Sans', sans-serif">主表</text>
+<text x="140" y="136" font-size="11" fill="#1f2328" text-anchor="middle" font-weight="400" font-family="ui-monospace, SFMono-Regular, Menlo, monospace">2^26 × 24 B</text>
+<text x="140" y="156" font-size="11" fill="#1f2328" text-anchor="middle" font-weight="400" font-family="ui-monospace, SFMono-Regular, Menlo, monospace">= 1.6 GB</text>
+<text x="140" y="182" font-size="10" fill="#59636e" text-anchor="middle" font-weight="400" font-family="-apple-system, BlinkMacSystemFont, 'Hiragino Sans', sans-serif">DRAM 往復</text>
+<text x="380" y="72" font-size="11" fill="#1f2328" text-anchor="middle" font-weight="600" font-family="-apple-system, BlinkMacSystemFont, 'Hiragino Sans', sans-serif">空き 10 未満</text>
+<rect x="280" y="84" width="200" height="120" rx="6" fill="#ffffff" stroke="#2f6f3e" stroke-width="1.6"/>
+<text x="380" y="112" font-size="13" fill="#2f6f3e" text-anchor="middle" font-weight="700" font-family="-apple-system, BlinkMacSystemFont, 'Hiragino Sans', sans-serif">中間表</text>
+<text x="380" y="136" font-size="11" fill="#1f2328" text-anchor="middle" font-weight="400" font-family="ui-monospace, SFMono-Regular, Menlo, monospace">2^19</text>
+<text x="380" y="156" font-size="11" fill="#1f2328" text-anchor="middle" font-weight="400" font-family="ui-monospace, SFMono-Regular, Menlo, monospace">12.6 MB</text>
+<text x="380" y="182" font-size="10" fill="#59636e" text-anchor="middle" font-weight="400" font-family="-apple-system, BlinkMacSystemFont, 'Hiragino Sans', sans-serif">キャッシュ常駐</text>
+<text x="620" y="72" font-size="11" fill="#1f2328" text-anchor="middle" font-weight="600" font-family="-apple-system, BlinkMacSystemFont, 'Hiragino Sans', sans-serif">空き 5〜6</text>
+<rect x="520" y="84" width="200" height="120" rx="6" fill="#ffffff" stroke="#876819" stroke-width="1.6"/>
+<text x="620" y="112" font-size="13" fill="#876819" text-anchor="middle" font-weight="700" font-family="-apple-system, BlinkMacSystemFont, 'Hiragino Sans', sans-serif">浅域専用表</text>
+<text x="620" y="136" font-size="11" fill="#1f2328" text-anchor="middle" font-weight="400" font-family="ui-monospace, SFMono-Regular, Menlo, monospace">—</text>
+<text x="620" y="156" font-size="11" fill="#1f2328" text-anchor="middle" font-weight="400" font-family="ui-monospace, SFMono-Regular, Menlo, monospace">—</text>
+<text x="620" y="182" font-size="10" fill="#59636e" text-anchor="middle" font-weight="400" font-family="-apple-system, BlinkMacSystemFont, 'Hiragino Sans', sans-serif">ノード −13%</text>
+<text x="40" y="232" font-size="10" fill="#59636e" text-anchor="start" font-weight="400" font-family="-apple-system, BlinkMacSystemFont, 'Hiragino Sans', sans-serif">2^21 (50 MB) 版はノード数が少ないのに 2^19 版より遅い — 効いているのはヒット率ではなくメモリ遅延</text>
+<text x="40" y="250" font-size="10" fill="#1f2328" text-anchor="start" font-weight="600" font-family="-apple-system, BlinkMacSystemFont, 'Hiragino Sans', sans-serif">表の分割で全問 −2.7%</text>
+</svg>
