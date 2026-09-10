@@ -1,8 +1,8 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1120" height="1062" viewBox="0 0 1120 1062">
 <style>text{font-family:-apple-system,BlinkMacSystemFont,"Hiragino Sans",sans-serif;fill:#1a1f26}.h1{font-size:20px;font-weight:700}.h2{font-size:13px;font-weight:700;fill:#3d4753}.sub{font-size:12px;fill:#6b7480}.pname{font-size:11.5px;font-weight:700}.psub{font-size:10px;fill:#6b7480}.cell{font-size:11px;fill:#e8edf3;text-anchor:middle;font-weight:600}.st{font-size:12px;fill:#3d4753}</style>
 <rect width="1120" height="1062" fill="#fff"/>
-<text x="24" y="34" class="h1">kuroobi 現行 (出荷中の nnue.bin)</text>
-<text x="24" y="55" class="sub">リポジトリの COMPACT_PATTERNS の定義から実測。NNUE_PATTERNS とマスクは完全に同一で、違いは表を共有するかどうかだけ (74,358 行 対 297,432 行)。</text>
+<text x="24" y="34" class="h1">neural-reversi</text>
+<text x="24" y="55" class="sub">4 つの中で唯一の NNUE 専用セット。最大 9 マスで、他の 3 つが持つ 10 マス形が無い。向きごとに別表を持つ規約なので、実際の行数は非共有側の 297,432。</text>
 <text x="24" y="77" class="st">8 形 / 32 マスク / 表の行数 共有 74,358・非共有 297,432 / 最大 9 マス</text>
 <text x="24" y="97" class="st">被覆 — 隅 4 / X 5 / C 4 / 辺中 3.0 / 中央 5 / 最小 3</text>
 <text x="24" y="116" class="h2">形 (各形の代表マスク 1 枚。実際は盤の対称形に展開される)</text>
