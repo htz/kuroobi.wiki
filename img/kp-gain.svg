@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="300" viewBox="0 0 760 300" font-family="-apple-system, BlinkMacSystemFont, 'Hiragino Sans', sans-serif">
+<rect width="760" height="300" fill="#ffffff"/>
+<text x="24" y="30" font-size="15" font-weight="700" fill="#1f2328" text-anchor="start">変更ごとの効き: 1 万セルあたりの MSE の下がり幅</text>
+<text x="24" y="50" font-size="11.5" font-weight="400" fill="#59636e" text-anchor="start">5 エポック時点、段階 8〜59 の平均。右の数字は「下がり幅 / 増えるセル数」</text>
+<text x="200" y="92" font-size="11.5" font-weight="400" fill="#1f2328" text-anchor="end">隅の 2×5 を足す</text>
+<path d="M210 78 h293.5 a4 4 0 0 1 4 4 v12 a4 4 0 0 1 -4 4 h-293.5 z" fill="#2d5f99"/>
+<text x="515.4930425014253" y="92" font-size="11.5" font-weight="600" fill="#1f2328" text-anchor="start">0.202</text>
+<text x="730" y="92" font-size="10.5" font-weight="400" fill="#59636e" text-anchor="end">−1.19 / 59,049</text>
+<text x="200" y="126" font-size="11.5" font-weight="400" fill="#1f2328" text-anchor="end">2 段目 + 両隅</text>
+<path d="M210 112 h143.9 a4 4 0 0 1 4 4 v12 a4 4 0 0 1 -4 4 h-143.9 z" fill="#2d5f99"/>
+<text x="365.93404025228443" y="126" font-size="11.5" font-weight="600" fill="#1f2328" text-anchor="start">0.100</text>
+<text x="730" y="126" font-size="10.5" font-weight="400" fill="#59636e" text-anchor="end">−0.53 / 52,488</text>
+<text x="200" y="160" font-size="11.5" font-weight="400" fill="#1f2328" text-anchor="end">3 段目 + 両 X</text>
+<path d="M210 146 h100.3 a4 4 0 0 1 4 4 v12 a4 4 0 0 1 -4 4 h-100.3 z" fill="#2d5f99"/>
+<text x="322.34130975969106" y="160" font-size="11.5" font-weight="600" fill="#1f2328" text-anchor="start">0.071</text>
+<text x="730" y="160" font-size="10.5" font-weight="400" fill="#59636e" text-anchor="end">−0.37 / 52,488</text>
+<text x="200" y="194" font-size="11.5" font-weight="400" fill="#1f2328" text-anchor="end">斜め 3 種を 10 マスに</text>
+<path d="M210 180 h39.6 a4 4 0 0 1 4 4 v12 a4 4 0 0 1 -4 4 h-39.6 z" fill="#2d5f99"/>
+<text x="261.6239797617636" y="194" font-size="11.5" font-weight="600" fill="#1f2328" text-anchor="start">0.030</text>
+<text x="730" y="194" font-size="10.5" font-weight="400" fill="#59636e" text-anchor="end">−0.35 / 118,098</text>
+<text x="200" y="228" font-size="11.5" font-weight="400" fill="#1f2328" text-anchor="end">4 段目 + 中央 2 マス</text>
+<path d="M210 214 h38.2 a4 4 0 0 1 4 4 v12 a4 4 0 0 1 -4 4 h-38.2 z" fill="#2d5f99"/>
+<text x="260.186513379929" y="228" font-size="11.5" font-weight="600" fill="#1f2328" text-anchor="start">0.029</text>
+<text x="730" y="228" font-size="10.5" font-weight="400" fill="#59636e" text-anchor="end">−0.15 / 52,488</text>
+<text x="200" y="262" font-size="11.5" font-weight="400" fill="#1f2328" text-anchor="end">隅の 3×3 + D4</text>
+<path d="M210 248 h3.1 a4 4 0 0 1 4 4 v12 a4 4 0 0 1 -4 4 h-3.1 z" fill="#2d5f99"/>
+<text x="225.12483337083245" y="262" font-size="11.5" font-weight="600" fill="#1f2328" text-anchor="start">0.005</text>
+<text x="730" y="262" font-size="10.5" font-weight="400" fill="#59636e" text-anchor="end">−0.02 / 39,366</text>
+<line x1="210" y1="70" x2="210" y2="274" stroke="#d0d7de" stroke-width="1.2"/>
+</svg>
