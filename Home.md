@@ -35,12 +35,15 @@ flowchart TD
   S -.->|"手を引く"| K["定石"]
   S7 -.-> G["GGS クライアント"]
   G -.->|"棋譜を戻す"| M["実戦から弱点を測る"]
+  S -.-> W["ブラウザで動かす (wasm)"]
+  E -.-> W
   style R fill:#b54c39,color:#fff
   style B fill:#2d5f99,color:#fff
   style S fill:#4b782b,color:#fff
   style E fill:#876819,color:#fff
   style G fill:#5c4b8a,color:#fff
   style M fill:#5c4b8a,color:#fff
+  style W fill:#5c4b8a,color:#fff
 ```
 
 ### 盤面
@@ -91,3 +94,9 @@ flowchart TD
 | --- | --- |
 | [GGS クライアントの作り方](GGS-クライアントの作り方) | 実際に人と戦わせる。プロトコル・同期対局・切断からの復帰 |
 | [実戦の棋譜から弱点を測る](実戦の棋譜から弱点を測る) | **勝率では場所が分からない。**空きマス別に 1 手あたりの損失を出す |
+
+### ブラウザで動かす
+
+| | |
+| --- | --- |
+| [ブラウザで動かす (wasm)](ブラウザで動かす-(wasm)) | 既存のエンジンを書き直さずに載せる。時計とスレッドの差し替え・SIMD・パターンと NNUE の作り・モデルの配り方。**ネイティブとノード数まで一致させてから速くする** |

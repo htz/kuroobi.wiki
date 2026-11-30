@@ -1,0 +1,345 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="824" height="434" viewBox="0 0 824 434" font-family="-apple-system, BlinkMacSystemFont, 'Hiragino Sans', sans-serif">
+<rect width="824" height="434" fill="#ffffff"/>
+<text x="24" y="30" font-size="15" font-weight="700" fill="#1f2328">NNUE の入力パターン (9 形、向きを含めて 32 個)</text>
+<text x="24" y="52" font-size="13" fill="#59636e">濃い色が代表の向き、淡い色が残りの向き</text>
+<text x="24" y="86" font-size="13" font-weight="600" fill="#1f2328">内側 2×4</text>
+<text x="24" y="244" font-size="13" fill="#59636e">8 マス × 4 向き</text>
+<rect x="24" y="96" width="128" height="128" fill="#eef1f4"/>
+<rect x="40" y="128" width="16" height="16" fill="#cfe0bd"/>
+<rect x="40" y="144" width="16" height="16" fill="#cfe0bd"/>
+<rect x="40" y="160" width="16" height="16" fill="#cfe0bd"/>
+<rect x="40" y="176" width="16" height="16" fill="#cfe0bd"/>
+<rect x="56" y="144" width="16" height="16" fill="#cfe0bd"/>
+<rect x="56" y="160" width="16" height="16" fill="#cfe0bd"/>
+<rect x="56" y="176" width="16" height="16" fill="#cfe0bd"/>
+<rect x="56" y="192" width="16" height="16" fill="#cfe0bd"/>
+<rect x="72" y="176" width="16" height="16" fill="#cfe0bd"/>
+<rect x="72" y="192" width="16" height="16" fill="#cfe0bd"/>
+<rect x="88" y="176" width="16" height="16" fill="#cfe0bd"/>
+<rect x="88" y="192" width="16" height="16" fill="#cfe0bd"/>
+<rect x="104" y="144" width="16" height="16" fill="#cfe0bd"/>
+<rect x="104" y="160" width="16" height="16" fill="#cfe0bd"/>
+<rect x="104" y="176" width="16" height="16" fill="#cfe0bd"/>
+<rect x="104" y="192" width="16" height="16" fill="#cfe0bd"/>
+<rect x="120" y="128" width="16" height="16" fill="#cfe0bd"/>
+<rect x="120" y="144" width="16" height="16" fill="#cfe0bd"/>
+<rect x="120" y="160" width="16" height="16" fill="#cfe0bd"/>
+<rect x="120" y="176" width="16" height="16" fill="#cfe0bd"/>
+<rect x="56" y="112" width="16" height="16" fill="#4b782b"/>
+<rect x="72" y="112" width="16" height="16" fill="#4b782b"/>
+<rect x="88" y="112" width="16" height="16" fill="#4b782b"/>
+<rect x="104" y="112" width="16" height="16" fill="#4b782b"/>
+<rect x="56" y="128" width="16" height="16" fill="#4b782b"/>
+<rect x="72" y="128" width="16" height="16" fill="#4b782b"/>
+<rect x="88" y="128" width="16" height="16" fill="#4b782b"/>
+<rect x="104" y="128" width="16" height="16" fill="#4b782b"/>
+<path d="M24 96v128M24 96h128" stroke="#c8d0d8" stroke-width="1" fill="none"/>
+<path d="M40 96v128M24 112h128" stroke="#c8d0d8" stroke-width="1" fill="none"/>
+<path d="M56 96v128M24 128h128" stroke="#c8d0d8" stroke-width="1" fill="none"/>
+<path d="M72 96v128M24 144h128" stroke="#c8d0d8" stroke-width="1" fill="none"/>
+<path d="M88 96v128M24 160h128" stroke="#c8d0d8" stroke-width="1" fill="none"/>
+<path d="M104 96v128M24 176h128" stroke="#c8d0d8" stroke-width="1" fill="none"/>
+<path d="M120 96v128M24 192h128" stroke="#c8d0d8" stroke-width="1" fill="none"/>
+<path d="M136 96v128M24 208h128" stroke="#c8d0d8" stroke-width="1" fill="none"/>
+<path d="M152 96v128M24 224h128" stroke="#c8d0d8" stroke-width="1" fill="none"/>
+<text x="184" y="86" font-size="13" font-weight="600" fill="#1f2328">大対角</text>
+<text x="184" y="244" font-size="13" fill="#59636e">8 マス × 2 向き</text>
+<rect x="184" y="96" width="128" height="128" fill="#eef1f4"/>
+<rect x="184" y="208" width="16" height="16" fill="#cfe0bd"/>
+<rect x="200" y="192" width="16" height="16" fill="#cfe0bd"/>
+<rect x="216" y="176" width="16" height="16" fill="#cfe0bd"/>
+<rect x="232" y="160" width="16" height="16" fill="#cfe0bd"/>
+<rect x="248" y="144" width="16" height="16" fill="#cfe0bd"/>
+<rect x="264" y="128" width="16" height="16" fill="#cfe0bd"/>
+<rect x="280" y="112" width="16" height="16" fill="#cfe0bd"/>
+<rect x="296" y="96" width="16" height="16" fill="#cfe0bd"/>
+<rect x="184" y="96" width="16" height="16" fill="#4b782b"/>
+<rect x="200" y="112" width="16" height="16" fill="#4b782b"/>
+<rect x="216" y="128" width="16" height="16" fill="#4b782b"/>
+<rect x="232" y="144" width="16" height="16" fill="#4b782b"/>
+<rect x="248" y="160" width="16" height="16" fill="#4b782b"/>
+<rect x="264" y="176" width="16" height="16" fill="#4b782b"/>
+<rect x="280" y="192" width="16" height="16" fill="#4b782b"/>
+<rect x="296" y="208" width="16" height="16" fill="#4b782b"/>
+<path d="M184 96v128M184 96h128" stroke="#c8d0d8" stroke-width="1" fill="none"/>
+<path d="M200 96v128M184 112h128" stroke="#c8d0d8" stroke-width="1" fill="none"/>
+<path d="M216 96v128M184 128h128" stroke="#c8d0d8" stroke-width="1" fill="none"/>
+<path d="M232 96v128M184 144h128" stroke="#c8d0d8" stroke-width="1" fill="none"/>
+<path d="M248 96v128M184 160h128" stroke="#c8d0d8" stroke-width="1" fill="none"/>
+<path d="M264 96v128M184 176h128" stroke="#c8d0d8" stroke-width="1" fill="none"/>
+<path d="M280 96v128M184 192h128" stroke="#c8d0d8" stroke-width="1" fill="none"/>
+<path d="M296 96v128M184 208h128" stroke="#c8d0d8" stroke-width="1" fill="none"/>
+<path d="M312 96v128M184 224h128" stroke="#c8d0d8" stroke-width="1" fill="none"/>
+<text x="344" y="86" font-size="13" font-weight="600" fill="#1f2328">中央 2×4 (横)</text>
+<text x="344" y="244" font-size="13" fill="#59636e">8 マス × 1 向き</text>
+<rect x="344" y="96" width="128" height="128" fill="#eef1f4"/>
+<rect x="376" y="144" width="16" height="16" fill="#4b782b"/>
+<rect x="392" y="144" width="16" height="16" fill="#4b782b"/>
+<rect x="408" y="144" width="16" height="16" fill="#4b782b"/>
+<rect x="424" y="144" width="16" height="16" fill="#4b782b"/>
+<rect x="376" y="160" width="16" height="16" fill="#4b782b"/>
+<rect x="392" y="160" width="16" height="16" fill="#4b782b"/>
+<rect x="408" y="160" width="16" height="16" fill="#4b782b"/>
+<rect x="424" y="160" width="16" height="16" fill="#4b782b"/>
+<path d="M344 96v128M344 96h128" stroke="#c8d0d8" stroke-width="1" fill="none"/>
+<path d="M360 96v128M344 112h128" stroke="#c8d0d8" stroke-width="1" fill="none"/>
+<path d="M376 96v128M344 128h128" stroke="#c8d0d8" stroke-width="1" fill="none"/>
+<path d="M392 96v128M344 144h128" stroke="#c8d0d8" stroke-width="1" fill="none"/>
+<path d="M408 96v128M344 160h128" stroke="#c8d0d8" stroke-width="1" fill="none"/>
+<path d="M424 96v128M344 176h128" stroke="#c8d0d8" stroke-width="1" fill="none"/>
+<path d="M440 96v128M344 192h128" stroke="#c8d0d8" stroke-width="1" fill="none"/>
+<path d="M456 96v128M344 208h128" stroke="#c8d0d8" stroke-width="1" fill="none"/>
+<path d="M472 96v128M344 224h128" stroke="#c8d0d8" stroke-width="1" fill="none"/>
+<text x="504" y="86" font-size="13" font-weight="600" fill="#1f2328">中央 2×4 (縦)</text>
+<text x="504" y="244" font-size="13" fill="#59636e">8 マス × 1 向き</text>
+<rect x="504" y="96" width="128" height="128" fill="#eef1f4"/>
+<rect x="552" y="128" width="16" height="16" fill="#4b782b"/>
+<rect x="568" y="128" width="16" height="16" fill="#4b782b"/>
+<rect x="552" y="144" width="16" height="16" fill="#4b782b"/>
+<rect x="568" y="144" width="16" height="16" fill="#4b782b"/>
+<rect x="552" y="160" width="16" height="16" fill="#4b782b"/>
+<rect x="568" y="160" width="16" height="16" fill="#4b782b"/>
+<rect x="552" y="176" width="16" height="16" fill="#4b782b"/>
+<rect x="568" y="176" width="16" height="16" fill="#4b782b"/>
+<path d="M504 96v128M504 96h128" stroke="#c8d0d8" stroke-width="1" fill="none"/>
+<path d="M520 96v128M504 112h128" stroke="#c8d0d8" stroke-width="1" fill="none"/>
+<path d="M536 96v128M504 128h128" stroke="#c8d0d8" stroke-width="1" fill="none"/>
+<path d="M552 96v128M504 144h128" stroke="#c8d0d8" stroke-width="1" fill="none"/>
+<path d="M568 96v128M504 160h128" stroke="#c8d0d8" stroke-width="1" fill="none"/>
+<path d="M584 96v128M504 176h128" stroke="#c8d0d8" stroke-width="1" fill="none"/>
+<path d="M600 96v128M504 192h128" stroke="#c8d0d8" stroke-width="1" fill="none"/>
+<path d="M616 96v128M504 208h128" stroke="#c8d0d8" stroke-width="1" fill="none"/>
+<path d="M632 96v128M504 224h128" stroke="#c8d0d8" stroke-width="1" fill="none"/>
+<text x="664" y="86" font-size="13" font-weight="600" fill="#1f2328">辺</text>
+<text x="664" y="244" font-size="13" fill="#59636e">8 マス × 4 向き</text>
+<rect x="664" y="96" width="128" height="128" fill="#eef1f4"/>
+<rect x="664" y="112" width="16" height="16" fill="#cfe0bd"/>
+<rect x="664" y="128" width="16" height="16" fill="#cfe0bd"/>
+<rect x="664" y="144" width="16" height="16" fill="#cfe0bd"/>
+<rect x="664" y="160" width="16" height="16" fill="#cfe0bd"/>
+<rect x="664" y="176" width="16" height="16" fill="#cfe0bd"/>
+<rect x="664" y="192" width="16" height="16" fill="#cfe0bd"/>
+<rect x="664" y="208" width="16" height="16" fill="#cfe0bd"/>
+<rect x="680" y="208" width="16" height="16" fill="#cfe0bd"/>
+<rect x="696" y="208" width="16" height="16" fill="#cfe0bd"/>
+<rect x="712" y="208" width="16" height="16" fill="#cfe0bd"/>
+<rect x="728" y="208" width="16" height="16" fill="#cfe0bd"/>
+<rect x="744" y="208" width="16" height="16" fill="#cfe0bd"/>
+<rect x="760" y="208" width="16" height="16" fill="#cfe0bd"/>
+<rect x="776" y="112" width="16" height="16" fill="#cfe0bd"/>
+<rect x="776" y="128" width="16" height="16" fill="#cfe0bd"/>
+<rect x="776" y="144" width="16" height="16" fill="#cfe0bd"/>
+<rect x="776" y="160" width="16" height="16" fill="#cfe0bd"/>
+<rect x="776" y="176" width="16" height="16" fill="#cfe0bd"/>
+<rect x="776" y="192" width="16" height="16" fill="#cfe0bd"/>
+<rect x="776" y="208" width="16" height="16" fill="#cfe0bd"/>
+<rect x="664" y="96" width="16" height="16" fill="#4b782b"/>
+<rect x="680" y="96" width="16" height="16" fill="#4b782b"/>
+<rect x="696" y="96" width="16" height="16" fill="#4b782b"/>
+<rect x="712" y="96" width="16" height="16" fill="#4b782b"/>
+<rect x="728" y="96" width="16" height="16" fill="#4b782b"/>
+<rect x="744" y="96" width="16" height="16" fill="#4b782b"/>
+<rect x="760" y="96" width="16" height="16" fill="#4b782b"/>
+<rect x="776" y="96" width="16" height="16" fill="#4b782b"/>
+<path d="M664 96v128M664 96h128" stroke="#c8d0d8" stroke-width="1" fill="none"/>
+<path d="M680 96v128M664 112h128" stroke="#c8d0d8" stroke-width="1" fill="none"/>
+<path d="M696 96v128M664 128h128" stroke="#c8d0d8" stroke-width="1" fill="none"/>
+<path d="M712 96v128M664 144h128" stroke="#c8d0d8" stroke-width="1" fill="none"/>
+<path d="M728 96v128M664 160h128" stroke="#c8d0d8" stroke-width="1" fill="none"/>
+<path d="M744 96v128M664 176h128" stroke="#c8d0d8" stroke-width="1" fill="none"/>
+<path d="M760 96v128M664 192h128" stroke="#c8d0d8" stroke-width="1" fill="none"/>
+<path d="M776 96v128M664 208h128" stroke="#c8d0d8" stroke-width="1" fill="none"/>
+<path d="M792 96v128M664 224h128" stroke="#c8d0d8" stroke-width="1" fill="none"/>
+<text x="24" y="266" font-size="13" font-weight="600" fill="#1f2328">辺 2×4</text>
+<text x="24" y="424" font-size="13" fill="#59636e">8 マス × 8 向き</text>
+<rect x="24" y="276" width="128" height="128" fill="#eef1f4"/>
+<rect x="24" y="292" width="16" height="16" fill="#cfe0bd"/>
+<rect x="24" y="308" width="16" height="16" fill="#cfe0bd"/>
+<rect x="24" y="324" width="16" height="16" fill="#cfe0bd"/>
+<rect x="24" y="340" width="16" height="16" fill="#cfe0bd"/>
+<rect x="24" y="356" width="16" height="16" fill="#cfe0bd"/>
+<rect x="24" y="372" width="16" height="16" fill="#cfe0bd"/>
+<rect x="40" y="308" width="16" height="16" fill="#cfe0bd"/>
+<rect x="40" y="324" width="16" height="16" fill="#cfe0bd"/>
+<rect x="40" y="340" width="16" height="16" fill="#cfe0bd"/>
+<rect x="40" y="356" width="16" height="16" fill="#cfe0bd"/>
+<rect x="40" y="372" width="16" height="16" fill="#cfe0bd"/>
+<rect x="40" y="388" width="16" height="16" fill="#cfe0bd"/>
+<rect x="56" y="372" width="16" height="16" fill="#cfe0bd"/>
+<rect x="56" y="388" width="16" height="16" fill="#cfe0bd"/>
+<rect x="72" y="372" width="16" height="16" fill="#cfe0bd"/>
+<rect x="72" y="388" width="16" height="16" fill="#cfe0bd"/>
+<rect x="88" y="372" width="16" height="16" fill="#cfe0bd"/>
+<rect x="88" y="388" width="16" height="16" fill="#cfe0bd"/>
+<rect x="104" y="276" width="16" height="16" fill="#cfe0bd"/>
+<rect x="104" y="292" width="16" height="16" fill="#cfe0bd"/>
+<rect x="104" y="372" width="16" height="16" fill="#cfe0bd"/>
+<rect x="104" y="388" width="16" height="16" fill="#cfe0bd"/>
+<rect x="120" y="276" width="16" height="16" fill="#cfe0bd"/>
+<rect x="120" y="292" width="16" height="16" fill="#cfe0bd"/>
+<rect x="120" y="308" width="16" height="16" fill="#cfe0bd"/>
+<rect x="120" y="324" width="16" height="16" fill="#cfe0bd"/>
+<rect x="120" y="340" width="16" height="16" fill="#cfe0bd"/>
+<rect x="120" y="356" width="16" height="16" fill="#cfe0bd"/>
+<rect x="120" y="372" width="16" height="16" fill="#cfe0bd"/>
+<rect x="120" y="388" width="16" height="16" fill="#cfe0bd"/>
+<rect x="136" y="292" width="16" height="16" fill="#cfe0bd"/>
+<rect x="136" y="308" width="16" height="16" fill="#cfe0bd"/>
+<rect x="136" y="324" width="16" height="16" fill="#cfe0bd"/>
+<rect x="136" y="340" width="16" height="16" fill="#cfe0bd"/>
+<rect x="136" y="356" width="16" height="16" fill="#cfe0bd"/>
+<rect x="136" y="372" width="16" height="16" fill="#cfe0bd"/>
+<rect x="40" y="276" width="16" height="16" fill="#4b782b"/>
+<rect x="56" y="276" width="16" height="16" fill="#4b782b"/>
+<rect x="72" y="276" width="16" height="16" fill="#4b782b"/>
+<rect x="88" y="276" width="16" height="16" fill="#4b782b"/>
+<rect x="40" y="292" width="16" height="16" fill="#4b782b"/>
+<rect x="56" y="292" width="16" height="16" fill="#4b782b"/>
+<rect x="72" y="292" width="16" height="16" fill="#4b782b"/>
+<rect x="88" y="292" width="16" height="16" fill="#4b782b"/>
+<path d="M24 276v128M24 276h128" stroke="#c8d0d8" stroke-width="1" fill="none"/>
+<path d="M40 276v128M24 292h128" stroke="#c8d0d8" stroke-width="1" fill="none"/>
+<path d="M56 276v128M24 308h128" stroke="#c8d0d8" stroke-width="1" fill="none"/>
+<path d="M72 276v128M24 324h128" stroke="#c8d0d8" stroke-width="1" fill="none"/>
+<path d="M88 276v128M24 340h128" stroke="#c8d0d8" stroke-width="1" fill="none"/>
+<path d="M104 276v128M24 356h128" stroke="#c8d0d8" stroke-width="1" fill="none"/>
+<path d="M120 276v128M24 372h128" stroke="#c8d0d8" stroke-width="1" fill="none"/>
+<path d="M136 276v128M24 388h128" stroke="#c8d0d8" stroke-width="1" fill="none"/>
+<path d="M152 276v128M24 404h128" stroke="#c8d0d8" stroke-width="1" fill="none"/>
+<text x="184" y="266" font-size="13" font-weight="600" fill="#1f2328">隅 3×3</text>
+<text x="184" y="424" font-size="13" fill="#59636e">9 マス × 4 向き</text>
+<rect x="184" y="276" width="128" height="128" fill="#eef1f4"/>
+<rect x="184" y="356" width="16" height="16" fill="#cfe0bd"/>
+<rect x="184" y="372" width="16" height="16" fill="#cfe0bd"/>
+<rect x="184" y="388" width="16" height="16" fill="#cfe0bd"/>
+<rect x="200" y="356" width="16" height="16" fill="#cfe0bd"/>
+<rect x="200" y="372" width="16" height="16" fill="#cfe0bd"/>
+<rect x="200" y="388" width="16" height="16" fill="#cfe0bd"/>
+<rect x="216" y="356" width="16" height="16" fill="#cfe0bd"/>
+<rect x="216" y="372" width="16" height="16" fill="#cfe0bd"/>
+<rect x="216" y="388" width="16" height="16" fill="#cfe0bd"/>
+<rect x="264" y="276" width="16" height="16" fill="#cfe0bd"/>
+<rect x="264" y="292" width="16" height="16" fill="#cfe0bd"/>
+<rect x="264" y="308" width="16" height="16" fill="#cfe0bd"/>
+<rect x="264" y="356" width="16" height="16" fill="#cfe0bd"/>
+<rect x="264" y="372" width="16" height="16" fill="#cfe0bd"/>
+<rect x="264" y="388" width="16" height="16" fill="#cfe0bd"/>
+<rect x="280" y="276" width="16" height="16" fill="#cfe0bd"/>
+<rect x="280" y="292" width="16" height="16" fill="#cfe0bd"/>
+<rect x="280" y="308" width="16" height="16" fill="#cfe0bd"/>
+<rect x="280" y="356" width="16" height="16" fill="#cfe0bd"/>
+<rect x="280" y="372" width="16" height="16" fill="#cfe0bd"/>
+<rect x="280" y="388" width="16" height="16" fill="#cfe0bd"/>
+<rect x="296" y="276" width="16" height="16" fill="#cfe0bd"/>
+<rect x="296" y="292" width="16" height="16" fill="#cfe0bd"/>
+<rect x="296" y="308" width="16" height="16" fill="#cfe0bd"/>
+<rect x="296" y="356" width="16" height="16" fill="#cfe0bd"/>
+<rect x="296" y="372" width="16" height="16" fill="#cfe0bd"/>
+<rect x="296" y="388" width="16" height="16" fill="#cfe0bd"/>
+<rect x="184" y="276" width="16" height="16" fill="#4b782b"/>
+<rect x="200" y="276" width="16" height="16" fill="#4b782b"/>
+<rect x="216" y="276" width="16" height="16" fill="#4b782b"/>
+<rect x="184" y="292" width="16" height="16" fill="#4b782b"/>
+<rect x="200" y="292" width="16" height="16" fill="#4b782b"/>
+<rect x="216" y="292" width="16" height="16" fill="#4b782b"/>
+<rect x="184" y="308" width="16" height="16" fill="#4b782b"/>
+<rect x="200" y="308" width="16" height="16" fill="#4b782b"/>
+<rect x="216" y="308" width="16" height="16" fill="#4b782b"/>
+<path d="M184 276v128M184 276h128" stroke="#c8d0d8" stroke-width="1" fill="none"/>
+<path d="M200 276v128M184 292h128" stroke="#c8d0d8" stroke-width="1" fill="none"/>
+<path d="M216 276v128M184 308h128" stroke="#c8d0d8" stroke-width="1" fill="none"/>
+<path d="M232 276v128M184 324h128" stroke="#c8d0d8" stroke-width="1" fill="none"/>
+<path d="M248 276v128M184 340h128" stroke="#c8d0d8" stroke-width="1" fill="none"/>
+<path d="M264 276v128M184 356h128" stroke="#c8d0d8" stroke-width="1" fill="none"/>
+<path d="M280 276v128M184 372h128" stroke="#c8d0d8" stroke-width="1" fill="none"/>
+<path d="M296 276v128M184 388h128" stroke="#c8d0d8" stroke-width="1" fill="none"/>
+<path d="M312 276v128M184 404h128" stroke="#c8d0d8" stroke-width="1" fill="none"/>
+<text x="344" y="266" font-size="13" font-weight="600" fill="#1f2328">中央寄り 3×3</text>
+<text x="344" y="424" font-size="13" fill="#59636e">9 マス × 4 向き</text>
+<rect x="344" y="276" width="128" height="128" fill="#eef1f4"/>
+<rect x="360" y="340" width="16" height="16" fill="#cfe0bd"/>
+<rect x="360" y="356" width="16" height="16" fill="#cfe0bd"/>
+<rect x="360" y="372" width="16" height="16" fill="#cfe0bd"/>
+<rect x="376" y="340" width="16" height="16" fill="#cfe0bd"/>
+<rect x="376" y="356" width="16" height="16" fill="#cfe0bd"/>
+<rect x="376" y="372" width="16" height="16" fill="#cfe0bd"/>
+<rect x="392" y="340" width="16" height="16" fill="#cfe0bd"/>
+<rect x="392" y="356" width="16" height="16" fill="#cfe0bd"/>
+<rect x="392" y="372" width="16" height="16" fill="#cfe0bd"/>
+<rect x="408" y="292" width="16" height="16" fill="#cfe0bd"/>
+<rect x="408" y="308" width="16" height="16" fill="#cfe0bd"/>
+<rect x="408" y="324" width="16" height="16" fill="#cfe0bd"/>
+<rect x="408" y="340" width="16" height="16" fill="#cfe0bd"/>
+<rect x="408" y="356" width="16" height="16" fill="#cfe0bd"/>
+<rect x="408" y="372" width="16" height="16" fill="#cfe0bd"/>
+<rect x="424" y="292" width="16" height="16" fill="#cfe0bd"/>
+<rect x="424" y="308" width="16" height="16" fill="#cfe0bd"/>
+<rect x="424" y="324" width="16" height="16" fill="#cfe0bd"/>
+<rect x="424" y="340" width="16" height="16" fill="#cfe0bd"/>
+<rect x="424" y="356" width="16" height="16" fill="#cfe0bd"/>
+<rect x="424" y="372" width="16" height="16" fill="#cfe0bd"/>
+<rect x="440" y="292" width="16" height="16" fill="#cfe0bd"/>
+<rect x="440" y="308" width="16" height="16" fill="#cfe0bd"/>
+<rect x="440" y="324" width="16" height="16" fill="#cfe0bd"/>
+<rect x="440" y="340" width="16" height="16" fill="#cfe0bd"/>
+<rect x="440" y="356" width="16" height="16" fill="#cfe0bd"/>
+<rect x="440" y="372" width="16" height="16" fill="#cfe0bd"/>
+<rect x="360" y="292" width="16" height="16" fill="#4b782b"/>
+<rect x="376" y="292" width="16" height="16" fill="#4b782b"/>
+<rect x="392" y="292" width="16" height="16" fill="#4b782b"/>
+<rect x="360" y="308" width="16" height="16" fill="#4b782b"/>
+<rect x="376" y="308" width="16" height="16" fill="#4b782b"/>
+<rect x="392" y="308" width="16" height="16" fill="#4b782b"/>
+<rect x="360" y="324" width="16" height="16" fill="#4b782b"/>
+<rect x="376" y="324" width="16" height="16" fill="#4b782b"/>
+<rect x="392" y="324" width="16" height="16" fill="#4b782b"/>
+<path d="M344 276v128M344 276h128" stroke="#c8d0d8" stroke-width="1" fill="none"/>
+<path d="M360 276v128M344 292h128" stroke="#c8d0d8" stroke-width="1" fill="none"/>
+<path d="M376 276v128M344 308h128" stroke="#c8d0d8" stroke-width="1" fill="none"/>
+<path d="M392 276v128M344 324h128" stroke="#c8d0d8" stroke-width="1" fill="none"/>
+<path d="M408 276v128M344 340h128" stroke="#c8d0d8" stroke-width="1" fill="none"/>
+<path d="M424 276v128M344 356h128" stroke="#c8d0d8" stroke-width="1" fill="none"/>
+<path d="M440 276v128M344 372h128" stroke="#c8d0d8" stroke-width="1" fill="none"/>
+<path d="M456 276v128M344 388h128" stroke="#c8d0d8" stroke-width="1" fill="none"/>
+<path d="M472 276v128M344 404h128" stroke="#c8d0d8" stroke-width="1" fill="none"/>
+<text x="504" y="266" font-size="13" font-weight="600" fill="#1f2328">対角 7</text>
+<text x="504" y="424" font-size="13" fill="#59636e">7 マス × 4 向き</text>
+<rect x="504" y="276" width="128" height="128" fill="#eef1f4"/>
+<rect x="504" y="292" width="16" height="16" fill="#cfe0bd"/>
+<rect x="504" y="372" width="16" height="16" fill="#cfe0bd"/>
+<rect x="520" y="308" width="16" height="16" fill="#cfe0bd"/>
+<rect x="520" y="356" width="16" height="16" fill="#cfe0bd"/>
+<rect x="520" y="388" width="16" height="16" fill="#cfe0bd"/>
+<rect x="536" y="324" width="16" height="16" fill="#cfe0bd"/>
+<rect x="536" y="340" width="16" height="16" fill="#cfe0bd"/>
+<rect x="536" y="372" width="16" height="16" fill="#cfe0bd"/>
+<rect x="552" y="324" width="16" height="16" fill="#cfe0bd"/>
+<rect x="552" y="340" width="16" height="16" fill="#cfe0bd"/>
+<rect x="552" y="356" width="16" height="16" fill="#cfe0bd"/>
+<rect x="568" y="308" width="16" height="16" fill="#cfe0bd"/>
+<rect x="568" y="340" width="16" height="16" fill="#cfe0bd"/>
+<rect x="568" y="356" width="16" height="16" fill="#cfe0bd"/>
+<rect x="584" y="292" width="16" height="16" fill="#cfe0bd"/>
+<rect x="584" y="324" width="16" height="16" fill="#cfe0bd"/>
+<rect x="584" y="372" width="16" height="16" fill="#cfe0bd"/>
+<rect x="600" y="276" width="16" height="16" fill="#cfe0bd"/>
+<rect x="600" y="308" width="16" height="16" fill="#cfe0bd"/>
+<rect x="600" y="388" width="16" height="16" fill="#cfe0bd"/>
+<rect x="616" y="292" width="16" height="16" fill="#cfe0bd"/>
+<rect x="520" y="276" width="16" height="16" fill="#4b782b"/>
+<rect x="536" y="292" width="16" height="16" fill="#4b782b"/>
+<rect x="552" y="308" width="16" height="16" fill="#4b782b"/>
+<rect x="568" y="324" width="16" height="16" fill="#4b782b"/>
+<rect x="584" y="340" width="16" height="16" fill="#4b782b"/>
+<rect x="600" y="356" width="16" height="16" fill="#4b782b"/>
+<rect x="616" y="372" width="16" height="16" fill="#4b782b"/>
+<path d="M504 276v128M504 276h128" stroke="#c8d0d8" stroke-width="1" fill="none"/>
+<path d="M520 276v128M504 292h128" stroke="#c8d0d8" stroke-width="1" fill="none"/>
+<path d="M536 276v128M504 308h128" stroke="#c8d0d8" stroke-width="1" fill="none"/>
+<path d="M552 276v128M504 324h128" stroke="#c8d0d8" stroke-width="1" fill="none"/>
+<path d="M568 276v128M504 340h128" stroke="#c8d0d8" stroke-width="1" fill="none"/>
+<path d="M584 276v128M504 356h128" stroke="#c8d0d8" stroke-width="1" fill="none"/>
+<path d="M600 276v128M504 372h128" stroke="#c8d0d8" stroke-width="1" fill="none"/>
+<path d="M616 276v128M504 388h128" stroke="#c8d0d8" stroke-width="1" fill="none"/>
+<path d="M632 276v128M504 404h128" stroke="#c8d0d8" stroke-width="1" fill="none"/>
+</svg>
