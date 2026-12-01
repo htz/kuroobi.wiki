@@ -45,5 +45,5 @@
 <text x="288" y="174" font-size="10" fill="#59636e" text-anchor="start" font-weight="400" font-family="ui-monospace, SFMono-Regular, Menlo, monospace">空き = !(black | white)</text>
 <text x="288" y="210" font-size="10" fill="#1f2328" text-anchor="start" font-weight="400" font-family="-apple-system, BlinkMacSystemFont, 'Hiragino Sans', sans-serif">着手生成も反転も</text>
 <text x="288" y="228" font-size="10" fill="#1f2328" text-anchor="start" font-weight="600" font-family="-apple-system, BlinkMacSystemFont, 'Hiragino Sans', sans-serif">ビット演算だけで書ける</text>
-<text x="40" y="308" font-size="10" fill="#59636e" text-anchor="start" font-weight="400" font-family="-apple-system, BlinkMacSystemFont, 'Hiragino Sans', sans-serif">終盤のリーフ (空き 1〜4) だけは (手番側, 相手側) の 2 本を渡す — 手番の分岐が消える</text>
+<text x="40" y="308" font-size="10" fill="#59636e" text-anchor="start" font-weight="400" font-family="-apple-system, BlinkMacSystemFont, 'Hiragino Sans', sans-serif">終盤の浅い側 (空き 12 以下) だけは (手番側, 相手側) の 2 本を渡す — 手番の分岐が消える</text>
 </svg>

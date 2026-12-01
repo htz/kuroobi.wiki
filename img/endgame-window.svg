@@ -11,7 +11,7 @@
 <rect x="184.00000000000003" y="147" width="492.0" height="15" rx="3" fill="#b06a5c" stroke="none" stroke-width="1"/>
 <text x="20" y="182" font-size="12" fill="#1f2328" text-anchor="start" font-weight="700" font-family="-apple-system, BlinkMacSystemFont, 'Hiragino Sans', sans-serif">推定を中心に</text>
 <text x="36" y="206" font-size="10" fill="#59636e" text-anchor="start" font-weight="400" font-family="-apple-system, BlinkMacSystemFont, 'Hiragino Sans', sans-serif">推定 e を得る</text>
-<text x="36" y="230" font-size="10" fill="#59636e" text-anchor="start" font-weight="400" font-family="-apple-system, BlinkMacSystemFont, 'Hiragino Sans', sans-serif">[e−2, e+2]</text>
+<text x="36" y="230" font-size="10" fill="#59636e" text-anchor="start" font-weight="400" font-family="-apple-system, BlinkMacSystemFont, 'Hiragino Sans', sans-serif">選択的な段 [e−2, e+2] → 最後の厳密探索 [e−1, e+1]</text>
 <rect x="413.6" y="219" width="32.799999999999955" height="15" rx="3" fill="#4a7fb5" stroke="none" stroke-width="1"/>
 <text x="36" y="254" font-size="10" fill="#59636e" text-anchor="start" font-weight="400" font-family="-apple-system, BlinkMacSystemFont, 'Hiragino Sans', sans-serif">外れた側だけ 2 倍</text>
 <rect x="364.4" y="243" width="82.0" height="15" rx="3" fill="#4a7fb5" stroke="none" stroke-width="1"/>
